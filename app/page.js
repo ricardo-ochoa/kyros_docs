@@ -35,32 +35,6 @@ export default function HomePage() {
 
         </div>
 
-        <div className="mt-16 grid gap-4 md:grid-cols-3">
-          <div className="rounded-2xl border border-neutral-800 bg-neutral-950/80 p-6">
-            <FileText className="mb-4 text-orange-400" />
-            <h3 className="mb-2 font-bold text-white">Markdown</h3>
-            <p className="text-sm leading-6 text-neutral-400">
-              Escribe documentación usando archivos `.md` fáciles de editar.
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-neutral-800 bg-neutral-950/80 p-6">
-            <Layers className="mb-4 text-orange-400" />
-            <h3 className="mb-2 font-bold text-white">Organización</h3>
-            <p className="text-sm leading-6 text-neutral-400">
-              Divide tu documentación por secciones, módulos, proyectos o APIs.
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-neutral-800 bg-neutral-950/80 p-6">
-            <Code2 className="mb-4 text-orange-400" />
-            <h3 className="mb-2 font-bold text-white">Código</h3>
-            <p className="text-sm leading-6 text-neutral-400">
-              Muestra bloques de código, tablas, listas y contenido técnico.
-            </p>
-          </div>
-        </div>
-
         <div className="mt-12">
           <h2 className="mb-4 text-xl font-bold text-white">
             Secciones disponibles
